@@ -42,7 +42,7 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 <div align="center">
 
-### 🛢️ Data Engineering
+### ⚙️ Engineering
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -61,7 +61,7 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 ![OpenAI](https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/CLAUDE%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-### ⚙️ Engineering
+### 🛢️ Data Engineering
 
 ![Python](https://img.shields.io/badge/-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/-PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
