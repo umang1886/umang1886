@@ -1,41 +1,128 @@
-## About Me
+<!-- ===================== HERO BANNER ===================== -->
+<div align="center">
 
-Hi, I’m Umang Vaghela, a Computer Science Engineering student with a strong interest in Artificial Intelligence,Machine Learning and Generative AI. I enjoy building practical and real-world applications using AI-driven logic, web technologies, and automation.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Umang%20Vaghela&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%C2%B7%20ML%20%C2%B7%20Generative%20AI%20%C2%B7%20AI%20Agents&descAlignY=60&descSize=18" width="100%" />
 
-I have hands-on experience with Python, Flask, JavaScript, MySQL, and tools like n8n, Supabase, and APIs. I actively participate in hackathons and enjoy turning ideas into fully working products with clean UI and efficient backend logic.
+<a href="https://github.com/umang1886">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Data+Engineer+with+AI+%26+ML+knowledge;Databricks+%7C+Microsoft+Fabric+%7C+Azure;Building+AI+Agents+%26+Automation+Systems;Turning+raw+data+into+intelligent+products" alt="Typing SVG" />
+</a>
 
-I’m always curious to learn new technologies, improve my problem-solving skills, and collaborate on interesting projects. My goal is to keep growing as a developer and create solutions that make an impact.
+<br/>
 
-## My Skills
+![Profile Views](https://komarev.com/ghpvc/?username=umang1886&label=Profile%20Views&color=2ea043&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/umang1886?style=for-the-badge&logo=github&color=203a43)
 
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff"> 
-<img src="https://img.shields.io/badge/Django-%23092E20.svg?logo=django&logoColor=white"> 
-<img src="https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff"> 
-<img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white"> 
-<img src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white"> 
-<img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff"> 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000"> 
-<img src="https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff"> 
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff"> 
-<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white"> 
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-web-services&logoColor=white"> 
-<img src="https://img.shields.io/badge/Firebase-039BE5?logo=Firebase&logoColor=white"> 
-<img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff"> 
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=fff"> 
-<img src="https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white"> 
-<img src="https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff"> 
-<img src="https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff"> 
-<img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"> 
-<img src="https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white"> 
+</div>
 
-## GitHub Stats
+---
 
-<table><tbody><tr border="none"><td width="50%" align="center">
-<img align="center" src="https://readme-stats-fork-mauve.vercel.app/api/?username=umang1886&theme=dark&show_icons=true&count_private=true">
+<!-- ===================== ABOUT CARD ===================== -->
+## 👨‍💻 About Me
 
-<img alt="Mark streak" src="https://github-readme-streak-stats-five-roan.vercel.app?user=umang1886&theme=dark"></td><td width="50%" align="center">
-<img align="center" src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=umang1886&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=6"></td></tr></tbody></table>
+```text
+{
+  "name"      : "Umang Vaghela",
+  "role"      : "Data Engineer · ML · Generative AI · AI Agents Developer",
+  "focus"     : ["Databricks", "Microsoft Fabric", "Microsoft Azure", "AI Agents", "Automation Systems"],
+  "building"  : "Scalable data pipelines + intelligent AI agents",
+  "learning"  : "MLOps, LLM orchestration, Agentic workflows",
+  "email"     : "vaghelaumang1886@gmail.com"
+}
+```
 
-## Connect with me
+I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Databricks, Microsoft Fabric and Azure**, and build **AI Agents and automation systems** that turn data into real-world solutions.
 
-<p align="center">🔗 LinkedIn: <a href="https://www.linkedin.com/in/umang-vaghela-b92701302?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BL4a8w8WuQ0%2BDN9ISClXNFw%3D%3D" target="_blank">Umang Vaghela</a> Email: vaghelaumang1886@gmail.com</p>
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Email_Me-vaghelaumang1886@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaghelaumang1886@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umang-vaghela-b92701302)
+[![GitHub](https://img.shields.io/badge/GitHub-umang1886-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umang1886)
+
+</div>
+
+---
+
+<!-- ===================== SKILLS ===================== -->
+## 🔥 Toolbelt
+
+<div align="center">
+
+### 🛢️ Data Engineering
+
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+### 🧠 AI · ML
+
+![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![MLOps](https://img.shields.io/badge/MLOPS-0A9EDC?style=for-the-badge&logo=mlflow&logoColor=white)
+![GenAI](https://img.shields.io/badge/GEN%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20AGENTS-2EA043?style=for-the-badge&logo=robotframework&logoColor=white)
+![LangChain](https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/CLAUDE%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+### ⚙️ Engineering
+
+![Python](https://img.shields.io/badge/-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/-PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/-DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Fabric](https://img.shields.io/badge/-MICROSOFT%20FABRIC-117865?style=for-the-badge&logo=microsoft&logoColor=white)
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=py,azure,aws,gcp,docker,kubernetes,linux,postgres&perline=8" alt="engineering skills" />
+
+</div>
+
+---
+
+<!-- ===================== STATS ===================== -->
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=umang1886&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umang1886&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ===================== ACTIVITY ===================== -->
+## ⚡ GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=umang1886&theme=github-dark-blue&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=umang1886&theme=github-compact&hide_border=true&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff" width="100%" />
+
+</div>
+
+---
+
+<!-- ===================== SNAKE ===================== -->
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umang1886/umang1886/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umang1886/umang1886/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/umang1886/umang1886/output/github-snake-dark.svg" />
+</picture>
+
+<br/><br/>
+
+**💬 Building something with data or AI agents? [Let's talk.](mailto:vaghelaumang1886@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+
+</div>
