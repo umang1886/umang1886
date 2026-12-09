@@ -23,16 +23,9 @@
 
 ## 👨‍💻 About Me
 
-```json
-{
-  "name"     : "Umang Vaghela",
-  "role"     : "Data Engineer · ML · Generative AI · AI Agents Developer",
-  "focus"    : ["Databricks", "Microsoft Fabric", "Microsoft Azure", "AI Agents", "Automation Systems"],
-  "building" : "Scalable data pipelines + intelligent AI agents",
-  "learning" : "MLOps, LLM orchestration, Agentic workflows",
-  "email"    : "vaghelaumang1886@gmail.com"
-}
-```
+<div align="center">
+  <img src="https://raw.githubusercontent.com/umang1886/umang1886/main/assets/about.svg" alt="About Umang Vaghela" width="100%" />
+</div>
 
 I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Databricks, Microsoft Fabric and Azure**, and build **AI Agents and automation systems** that turn data into real-world solutions.
 
@@ -42,7 +35,7 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 <div align="center">
 
-### ⚙️ Engineering
+### 🛢️ Data Engineering
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -61,7 +54,7 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 ![OpenAI](https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/CLAUDE%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-### 🛢️ Data Engineering
+### ⚙️ Engineering
 
 ![Python](https://img.shields.io/badge/-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/-PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -80,8 +73,7 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=umang1886&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umang1886&layout=compact&theme=github_dark&hide_border=true" />
+<img src="https://raw.githubusercontent.com/umang1886/umang1886/main/assets/stats.svg" alt="GitHub stats" width="100%" />
 
 </div>
 
@@ -115,6 +107,6 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 **💬 Building something with data or AI agents? [Let's talk.](mailto:vaghelaumang1886@gmail.com)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/umang1886/umang1886/main/assets/footer.svg" alt="Footer" width="100%" />
 
 </div>
