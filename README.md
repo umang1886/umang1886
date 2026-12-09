@@ -1,7 +1,10 @@
-<!-- ===================== HERO BANNER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Umang%20Vaghela&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%C2%B7%20ML%20%C2%B7%20Generative%20AI%20%C2%B7%20AI%20Agents&descAlignY=60&descSize=18" width="100%" />
+<!-- ===== HERO (animated waveform) ===== -->
+<img src="https://raw.githubusercontent.com/umang1886/umang1886/main/assets/hero.svg" alt="Umang Vaghela - Data Engineer" width="100%" />
+
+<!-- ===== ROLE CARD ===== -->
+<img src="https://raw.githubusercontent.com/umang1886/umang1886/main/assets/card.svg" alt="Data Engineer and AI Agents Developer" width="100%" />
 
 <a href="https://github.com/umang1886">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Data+Engineer+with+AI+%26+ML+knowledge;Databricks+%7C+Microsoft+Fabric+%7C+Azure;Building+AI+Agents+%26+Automation+Systems;Turning+raw+data+into+intelligent+products" alt="Typing SVG" />
@@ -9,40 +12,32 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=umang1886&label=Profile%20Views&color=2ea043&style=for-the-badge)
+[![Gmail](https://img.shields.io/badge/EMAIL-vaghelaumang1886@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaghelaumang1886@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umang-vaghela-b92701302)
+![Profile Views](https://komarev.com/ghpvc/?username=umang1886&label=PROFILE%20VIEWS&color=2ea043&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/umang1886?style=for-the-badge&logo=github&color=203a43)
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT CARD ===================== -->
 ## 👨‍💻 About Me
 
-```text
+```json
 {
-  "name"      : "Umang Vaghela",
-  "role"      : "Data Engineer · ML · Generative AI · AI Agents Developer",
-  "focus"     : ["Databricks", "Microsoft Fabric", "Microsoft Azure", "AI Agents", "Automation Systems"],
-  "building"  : "Scalable data pipelines + intelligent AI agents",
-  "learning"  : "MLOps, LLM orchestration, Agentic workflows",
-  "email"     : "vaghelaumang1886@gmail.com"
+  "name"     : "Umang Vaghela",
+  "role"     : "Data Engineer · ML · Generative AI · AI Agents Developer",
+  "focus"    : ["Databricks", "Microsoft Fabric", "Microsoft Azure", "AI Agents", "Automation Systems"],
+  "building" : "Scalable data pipelines + intelligent AI agents",
+  "learning" : "MLOps, LLM orchestration, Agentic workflows",
+  "email"    : "vaghelaumang1886@gmail.com"
 }
 ```
 
 I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Databricks, Microsoft Fabric and Azure**, and build **AI Agents and automation systems** that turn data into real-world solutions.
 
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Email_Me-vaghelaumang1886@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaghelaumang1886@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umang-vaghela-b92701302)
-[![GitHub](https://img.shields.io/badge/GitHub-umang1886-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umang1886)
-
-</div>
-
 ---
 
-<!-- ===================== SKILLS ===================== -->
 ## 🔥 Toolbelt
 
 <div align="center">
@@ -81,7 +76,6 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 ---
 
-<!-- ===================== STATS ===================== -->
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -93,7 +87,6 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 ---
 
-<!-- ===================== ACTIVITY ===================== -->
 ## ⚡ GitHub Activity
 
 <div align="center">
@@ -108,7 +101,6 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 ---
 
-<!-- ===================== SNAKE ===================== -->
 ## 🐍 Contribution Snake
 
 <div align="center">
