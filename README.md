@@ -88,7 +88,8 @@ I'm a **Data Engineer with AI/ML knowledge**. I design data pipelines on **Datab
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umang1886&theme=github-compact&hide_border=true&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff" width="100%" />
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=umang1886&theme=github-compact&hide_border=true&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff" width="100%" alt="GitHub Activity Graph" />
 
 </div>
 
